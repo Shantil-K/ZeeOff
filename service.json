@@ -1,8 +1,8 @@
 {
-  "id": "com.zeeoff.patcher",
+  "id": "io.github.shantil-k.zeeoff",
   "name": "ZeeOff",
   "slug": "zeeoff",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "vendor": "zeeoff",
   "description": "ZEE5 ad-block patcher (pre-roll, mid-roll, pause & masthead ads)",
   "repo": "https://github.com/Shantil-K/ZeeOff",
