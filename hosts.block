@@ -1,0 +1,11 @@
+# Third-party analytics used by lg.zee5.com (ZEE5 webOS app).
+# Only analytics hosts: never add ZEE5 API, CDN or ad-decision hosts other apps may need.
+0.0.0.0 cws.conviva.com
+0.0.0.0 ipv4.cws.conviva.com
+0.0.0.0 ipv6.cws.conviva.com
+0.0.0.0 pings.conviva.com
+0.0.0.0 appgw.conviva.com
+0.0.0.0 rc.conviva.com
+0.0.0.0 api-js.mixpanel.com
+0.0.0.0 region1.google-analytics.com
+0.0.0.0 bam.nr-data.net

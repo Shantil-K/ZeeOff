@@ -1,0 +1,13 @@
+{
+  "id": "com.zeeoff.patcher",
+  "name": "ZeeOff",
+  "slug": "zeeoff",
+  "version": "0.1.0",
+  "vendor": "zeeoff",
+  "description": "ZEE5 ad-block patcher (pre-roll, mid-roll, pause & masthead ads)",
+  "repo": "https://github.com/Shantil-K/ZeeOff",
+  "iconColor": "#120a1f",
+  "hostsLabel": "telemetry",
+  "target": { "name": "ZEE5", "appIds": ["com.zee5.app"] },
+  "help": "Scope: removes video ads (pre-roll, mid-roll, ad slates), the pause-screen ad and the home masthead ad, and blocks third-party analytics."
+}

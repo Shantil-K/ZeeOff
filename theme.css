@@ -1,0 +1,9 @@
+/* ZeeOff: ZEE5 purple accents over the OffCore base theme. */
+body { background: #0b0614; }
+.rail { background: #120a1f; border-color: #2a1a44; }
+.navbtn { background: #1a0f2e; border-color: #35215a; }
+.card { background: #100920; border-color: #2a1a44; }
+.switch.on { background: #8230c6; border-color: #a855f7; }
+.btn.primary { background: #6b21a8; border-color: #8b3fd9; }
+.navbtn:focus, .btn:focus, textarea:focus, .switch:focus { box-shadow: 0 0 0 0.18rem #e040fb; }
+.spinner { border-top-color: #c084fc; }
