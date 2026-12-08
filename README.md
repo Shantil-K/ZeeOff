@@ -42,10 +42,10 @@ Install the `.ipk` from the [releases](https://github.com/Shantil-K/ZeeOff/relea
 
 1. Launch **ZeeOff**
 2. Press **Start Service**. It installs the patch and closes ZEE5 if it is running.
-3. **Recommended:** enable **Autostart** so the patch is re-applied at every boot. This matters because ZEE5 updates replace the app folder.
+3. **Recommended:** enable **Autostart** so the patch is re-applied at every boot. ZEE5 updates replace the app folder and Autostart runs only at boot, so after an update reboot the TV or press **Start Service** again.
 4. **Launch ZEE5**: a "ZeeOff loaded" toast confirms the patch.
 
-**Stop Service** removes the user script and the hosts entries again. If something goes wrong, check the log on the **Details** page.
+**Stop Service** removes the user script and the hosts entries again. With **Autostart** on, the patch comes back at the next boot: turn Autostart off too to keep it removed. If something goes wrong, check the log on the **Details** page.
 
 ## Building
 
