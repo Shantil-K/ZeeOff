@@ -20,6 +20,7 @@ var SPAPI_AD_KEYS = ['ssaiDetails', 'daiDetails', 'adDetails'];
 OffCore.run({
   name: 'ZeeOff',
   version: SERVICE_VERSION,
+  debugBodies: /spapi[^\/]*\/singlePlayback\//i,
   global: '__ZEEOFF__',
   pages: /(^|\.)zee5\.com$/,
 
